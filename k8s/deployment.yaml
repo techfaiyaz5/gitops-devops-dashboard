@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: dashboard
-          image: ghcr.io/techfaiyaz5/gitops-devops-dashboard:latest
+          image: ghcr.io/techfaiyaz5/gitops-devops-dashboard:5696c3b814a5692aa2650328a51d0cdecdc0bbf8
           ports:
             - containerPort: 80
