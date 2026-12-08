@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevOps GitOps Dashboard | Faiyyaz Khan</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 32px;
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #065f46;
+            color: #34d399;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            color: #38bdf8;
+        }
+
+        p.sub {
+            color: #94a3b8;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+
+        .box {
+            background: #0f172a;
+            border: 1px solid #334155;
+            padding: 16px;
+            border-radius: 10px;
+        }
+
+        .label {
+            font-size: 12px;
+            color: #94a3b8;
+            text-transform: uppercase;
+        }
+
+        .value {
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 6px;
+            color: #f8fafc;
+        }
+
+        .stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: #334155;
+            color: #e2e8f0;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        footer {
+            margin-top: 24px;
+            font-size: 13px;
+            color: #64748b;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="badge">● LIVE VIA ARGO CD GITOPS</div>
+        <h1>DevOps Deployment Dashboard</h1>
+        <p class="sub">Automated CI/CD Pipeline with Docker Layer Caching & Kubernetes</p>
+
+        <div class="grid">
+            <div class="box">
+                <div class="label">App Version</div>
+                <div class="value">v1.0.0</div>
+            </div>
+            <div class="box">
+                <div class="label">Environment</div>
+                <div class="value">KinD (Local K8s)</div>
+            </div>
+            <div class="box">
+                <div class="label">Deployed By</div>
+                <div class="value">Faiyyaz Khan</div>
+            </div>
+        </div>
+
+        <div class="stack">
+            <span class="chip">Docker (Cached)</span>
+            <span class="chip">GitHub Actions</span>
+            <span class="chip">GHCR</span>
+            <span class="chip">Kubernetes</span>
+            <span class="chip">Argo CD</span>
+        </div>
+
+        <footer>GitHub: github.com/techfaiyaz5</footer>
+    </div>
+</body>
+
+</html>
